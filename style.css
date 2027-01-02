@@ -154,7 +154,7 @@ h3 {
 }
 .card-img-top {
   height: 180px;
-  width: 100%;
+  max-width: 100%;
   object-fit: cover;
   display: block;
 }
