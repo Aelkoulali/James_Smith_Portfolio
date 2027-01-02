@@ -153,7 +153,7 @@ h3 {
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 .card-img-top {
-  height: 180px;
+  max-height: 180px;
   max-width: 100%;
   object-fit: cover;
   display: block;
